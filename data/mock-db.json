@@ -1,0 +1,264 @@
+{
+  "peng_categories": [
+    {
+      "id": 1,
+      "name": "เมนูขายดีแนะนำ"
+    },
+    {
+      "id": 2,
+      "name": "อาหารจานเดียว"
+    },
+    {
+      "id": 3,
+      "name": "กับข้าวขึ้นชื่อ"
+    },
+    {
+      "id": 4,
+      "name": "ยำและส้มตำรสเด็ด"
+    },
+    {
+      "id": 5,
+      "name": "ต้มและแกงร้อนๆ"
+    },
+    {
+      "id": 6,
+      "name": "ของทานเล่น"
+    },
+    {
+      "id": 7,
+      "name": "เครื่องดื่มเย็นชื่นใจ"
+    }
+  ],
+  "peng_menu_item": [
+    {
+      "id": 101,
+      "peng_categories_id": 1,
+      "name": "ข้าวกะเพราเนื้อสับไข่ดาวกรอบ",
+      "price": 85,
+      "img": "https://images.unsplash.com/photo-1562565652-a0d8f0c59eb4?auto=format&fit=crop&w=800&q=80",
+      "is_available": true
+    },
+    {
+      "id": 102,
+      "peng_categories_id": 1,
+      "name": "ต้มยำกุ้งแม่น้ำน้ำข้น",
+      "price": 180,
+      "img": "https://images.unsplash.com/photo-1548943487-a2e4e43b4853?auto=format&fit=crop&w=800&q=80",
+      "is_available": true
+    },
+    {
+      "id": 103,
+      "peng_categories_id": 2,
+      "name": "ข้าวผัดปูก้อนจัมโบ้",
+      "price": 95,
+      "img": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=800&q=80",
+      "is_available": true
+    },
+    {
+      "id": 104,
+      "peng_categories_id": 2,
+      "name": "ผัดไทยกุ้งสดเส้นจันท์",
+      "price": 80,
+      "img": "https://images.unsplash.com/photo-1559314809-0d155014e29e?auto=format&fit=crop&w=800&q=80",
+      "is_available": true
+    },
+    {
+      "id": 105,
+      "peng_categories_id": 3,
+      "name": "ปลากะพงทอดน้ำปลา",
+      "price": 290,
+      "img": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=800&q=80",
+      "is_available": true
+    },
+    {
+      "id": 106,
+      "peng_categories_id": 3,
+      "name": "หมูกรอบคั่วพริกเกลือ",
+      "price": 140,
+      "img": "https://images.unsplash.com/photo-1625938145744-e380515399bf?auto=format&fit=crop&w=800&q=80",
+      "is_available": true
+    },
+    {
+      "id": 107,
+      "peng_categories_id": 4,
+      "name": "ส้มตำไทยไข่เค็ม",
+      "price": 65,
+      "img": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?auto=format&fit=crop&w=800&q=80",
+      "is_available": true
+    },
+    {
+      "id": 108,
+      "peng_categories_id": 4,
+      "name": "ยำวุ้นเส้นทะเลรวมมิตร",
+      "price": 130,
+      "img": "https://images.unsplash.com/photo-1626804475297-41608ea09aeb?auto=format&fit=crop&w=800&q=80",
+      "is_available": false
+    },
+    {
+      "id": 109,
+      "peng_categories_id": 5,
+      "name": "แกงเขียวหวานไก่ยอดมะพร้าว",
+      "price": 120,
+      "img": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?auto=format&fit=crop&w=800&q=80",
+      "is_available": true
+    },
+    {
+      "id": 110,
+      "peng_categories_id": 6,
+      "name": "ปีกไก่ทอดน้ำปลา",
+      "price": 90,
+      "img": "https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=800&q=80",
+      "is_available": true
+    },
+    {
+      "id": 111,
+      "peng_categories_id": 7,
+      "name": "ชาไทยเย็นสูตรต้นตำรับ",
+      "price": 45,
+      "img": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&q=80",
+      "is_available": true
+    },
+    {
+      "id": 112,
+      "peng_categories_id": 7,
+      "name": "น้ำแร่ธรรมชาติ (ขวด)",
+      "price": 15,
+      "img": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=800&q=80",
+      "is_available": true
+    }
+  ],
+  "peng_table": [
+    {
+      "id": 1,
+      "table_number": 1,
+      "qr_table": "TABLE-001",
+      "status": "AV",
+      "seat": 4
+    },
+    {
+      "id": 2,
+      "table_number": 2,
+      "qr_table": "TABLE-002",
+      "status": "AV",
+      "seat": 4
+    },
+    {
+      "id": 3,
+      "table_number": 3,
+      "qr_table": "TABLE-003",
+      "status": "AV",
+      "seat": 6
+    },
+    {
+      "id": 4,
+      "table_number": 4,
+      "qr_table": "TABLE-004",
+      "status": "AV",
+      "seat": 2
+    }
+  ],
+  "peng_orders": [
+    {
+      "id": 1,
+      "order_type": "ทานที่ร้าน",
+      "table_number": 1,
+      "status": "SO",
+      "customer_name": null,
+      "create_date": "2026-12-16T09:21:36.321Z",
+      "update_date": "2026-12-16T09:21:36.321Z"
+    },
+    {
+      "id": 2,
+      "order_type": "ทานที่ร้าน",
+      "table_number": 1,
+      "status": "SO",
+      "customer_name": null,
+      "create_date": "2026-12-16T09:22:08.590Z",
+      "update_date": "2026-12-16T09:22:08.590Z"
+    },
+    {
+      "id": 3,
+      "order_type": "ทานที่ร้าน",
+      "table_number": 1,
+      "status": "SO",
+      "customer_name": null,
+      "create_date": "2026-12-16T09:22:25.209Z",
+      "update_date": "2026-12-16T09:22:25.209Z"
+    },
+    {
+      "id": 4,
+      "order_type": "ทานที่ร้าน",
+      "table_number": 1,
+      "status": "SO",
+      "customer_name": "p",
+      "create_date": "2026-12-16T09:23:07.661Z",
+      "update_date": "2026-12-16T09:23:07.661Z"
+    },
+    {
+      "id": 5,
+      "order_type": "ทานที่ร้าน",
+      "table_number": 1,
+      "status": "SO",
+      "customer_name": null,
+      "create_date": "2026-12-16T09:35:51.598Z",
+      "update_date": "2026-12-16T09:35:51.598Z"
+    }
+  ],
+  "peng_orders_detail": [
+    {
+      "id": 1,
+      "peng_orders_id": 1,
+      "peng_menu_item_id": 104,
+      "qty": 1,
+      "spicy_level": "เผ็ดปกติ",
+      "note": null,
+      "price": 80,
+      "total_price": 80,
+      "status": "ST"
+    },
+    {
+      "id": 2,
+      "peng_orders_id": 2,
+      "peng_menu_item_id": 106,
+      "qty": 1,
+      "spicy_level": "เผ็ดปกติ",
+      "note": null,
+      "price": 140,
+      "total_price": 140,
+      "status": "ST"
+    },
+    {
+      "id": 3,
+      "peng_orders_id": 3,
+      "peng_menu_item_id": 111,
+      "qty": 1,
+      "spicy_level": "เผ็ดปกติ",
+      "note": null,
+      "price": 45,
+      "total_price": 45,
+      "status": "ST"
+    },
+    {
+      "id": 4,
+      "peng_orders_id": 4,
+      "peng_menu_item_id": 102,
+      "qty": 1,
+      "spicy_level": "เผ็ดปกติ",
+      "note": null,
+      "price": 180,
+      "total_price": 180,
+      "status": "ST"
+    },
+    {
+      "id": 5,
+      "peng_orders_id": 5,
+      "peng_menu_item_id": 112,
+      "qty": 1,
+      "spicy_level": "เผ็ดปกติ",
+      "note": null,
+      "price": 15,
+      "total_price": 15,
+      "status": "ST"
+    }
+  ]
+}
